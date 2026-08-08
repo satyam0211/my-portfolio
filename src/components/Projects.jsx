@@ -95,7 +95,7 @@ function Projects() {
             <article key={title} className={`project-card project-${tone}`}>
               <div className="project-visual">
                 <span className="project-index">{number}</span>
-                <img src={image} alt={`${title} website interface preview`} className="project-photo" loading="lazy" />
+                <img src={image.startsWith('/') ? `${import.meta.env.BASE_URL}${image.slice(1)}` : image} alt={`${title} website interface preview`} className="project-photo" loading="lazy" />
                 <span className="project-type-icon"><Icon /></span>
                 <p className="project-result"><span /> {result}</p>
               </div>

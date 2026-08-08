@@ -102,7 +102,7 @@ function Qualifications() {
             </div>
             <div className="mt-3">
               {certifications.map(({ title, provider, year, icon: Icon, url }) => (
-                <a className="certificate-item group" href={url} target="_blank" rel="noreferrer" key={title} title="Click to view certificate image">
+                <a className="certificate-item group" href={url.startsWith('/') ? `${import.meta.env.BASE_URL}${url.slice(1)}` : url} target="_blank" rel="noreferrer" key={title} title="Click to view certificate image">
                   <span className="certificate-icon"><Icon /></span>
                   <span className="min-w-0 flex-1"><strong>{title}</strong><small>{provider} · {year} (Click to view image)</small></span>
                   <LuExternalLink className="certificate-link-icon" />

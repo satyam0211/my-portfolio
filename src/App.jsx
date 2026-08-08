@@ -55,7 +55,7 @@ function App() {
         </div>
         <div className="flex items-center gap-3">
           <a
-            href="/assets/resume/resumedxd.pdf"
+            href={`${import.meta.env.BASE_URL}assets/resume/resumedxd.pdf`}
             download="Satyam_Mishra_Resume.pdf"
             className="nav-cta border-violet-500/40 bg-violet-600/20 hover:bg-violet-600/30"
             title="Download Satyam Mishra's Resume PDF"
@@ -79,7 +79,7 @@ function App() {
         {menuOpen && (
           <div className="mobile-menu md:hidden">
             {navLinks.map(([label, href]) => <a key={href} href={href} onClick={() => setMenuOpen(false)}>{label}<LuArrowUpRight /></a>)}
-            <a href="/assets/resume/resumedxd.pdf" download="Satyam_Mishra_Resume.pdf" className="mt-2 text-violet-400 font-semibold" onClick={() => setMenuOpen(false)}>
+            <a href={`${import.meta.env.BASE_URL}assets/resume/resumedxd.pdf`} download="Satyam_Mishra_Resume.pdf" className="mt-2 text-violet-400 font-semibold" onClick={() => setMenuOpen(false)}>
               Download Resume <LuDownload />
             </a>
           </div>
@@ -96,7 +96,7 @@ function App() {
             {skills.map(({ name, icon: Icon }) => <span key={name} className="skill-chip"><Icon /><span>{name}</span></span>)}
           </div>
           <div className="mt-9 flex flex-col gap-4 sm:flex-row sm:items-center">
-            <a href="/assets/resume/resumedxd.pdf" download="Satyam_Mishra_Resume.pdf" className="primary-button group">Download Resume<LuDownload className="text-sm transition-transform group-hover:translate-y-0.5" /></a>
+            <a href={`${import.meta.env.BASE_URL}assets/resume/resumedxd.pdf`} download="Satyam_Mishra_Resume.pdf" className="primary-button group">Download Resume<LuDownload className="text-sm transition-transform group-hover:translate-y-0.5" /></a>
             <a href="#work" className="secondary-button group">Explore projects<FaArrowRight className="text-sm transition-transform group-hover:translate-x-1" /></a>
           </div>
           <div className="mt-12 flex items-center gap-6 border-t border-white/10 pt-6"><p className="text-xs uppercase tracking-[0.18em] text-slate-500">Connect</p><a href="https://github.com/satyam0211/" target="_blank" rel="noreferrer" className="social-link" aria-label="GitHub"><FaGithub /></a><a href="https://www.linkedin.com/in/satyxmx/" target="_blank" rel="noreferrer" className="social-link" aria-label="LinkedIn"><FaLinkedinIn /></a><span className="h-px flex-1 bg-gradient-to-r from-white/10 to-transparent" /></div>
@@ -106,7 +106,7 @@ function App() {
           <div className="orbit orbit-large" /><div className="orbit orbit-small" />
           <div className="showcase-card">
             <div className="portrait-wrap">
-              <img src="/assets/profile/satyam-profile.png" alt="Satyam Mishra - Full Stack Developer" className="portrait-image" />
+              <img src={`${import.meta.env.BASE_URL}assets/profile/satyam-profile.png`} alt="Satyam Mishra - Full Stack Developer" className="portrait-image" />
               <div className="portrait-shade" />
               <div className="portrait-label"><span /> Open to collaborative dev teams</div>
             </div>
