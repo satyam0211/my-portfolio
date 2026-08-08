@@ -52,5 +52,5 @@ Follow these steps to run the project locally on your machine:
 ## 📬 Contact & Connect
 
 - **Portfolio:** [Satyam Mishra Portfolio](http://localhost:5173)
-- **LinkedIn:** [Satyam Mishra](https://linkedin.com)
+- **LinkedIn:** [Satyam Mishra](https://www.linkedin.com/in/satyxmx/)
 - **GitHub:** [@satyam0211](https://github.com/satyam0211)
