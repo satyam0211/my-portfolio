@@ -1,33 +1,83 @@
 import { FaArrowRight, FaChartBar, FaGithub } from 'react-icons/fa6'
-import { LuArrowUpRight, LuCheck, LuCoins, LuGamepad2, LuInstagram } from 'react-icons/lu'
+import { LuArrowUpRight, LuAudioLines, LuCheck, LuCoins, LuGamepad2, LuInstagram, LuPizza } from 'react-icons/lu'
 
 const projects = [
   {
     number: '01',
+    title: 'PizzaFlow — Real-Time Pizza Ordering & Inventory Platform',
+    category: 'Full-Stack MERN Application',
+    description: 'A full-stack pizza ordering platform with real-time order tracking using Socket.io, Razorpay payments, JWT authentication, RBAC, and automated inventory management.',
+    icon: LuPizza,
+    tone: 'violet',
+    image: '/assets/projects/project-commerce.png',
+    stack: ['React.js', 'Node.js', 'Express.js', 'MongoDB', 'Socket.io', 'Razorpay API', 'JWT', 'Jest', 'Node-Cron'],
+    work: [
+      'Built a full-stack pizza ordering platform with real-time order tracking using Socket.io',
+      'Integrated Razorpay payments, JWT authentication, RBAC, and automated inventory management',
+      'Added Node-Cron email alerts and Jest integration testing for payments, orders, and inventory',
+    ],
+    result: 'Real-time Socket.io tracking & automated inventory system',
+    sourceUrl: 'https://github.com/satyam0211/',
+  },
+  {
+    number: '02',
+    title: 'AI-Powered Meeting Audio & Video Transcription System',
+    category: 'AI & Speech Processing',
+    description: 'A speech-to-text application supporting MP3, WAV, and MP4 meeting recordings with transcript generation and Word Error Rate (WER) evaluation.',
+    icon: LuAudioLines,
+    tone: 'teal',
+    image: '/assets/projects/project-workspace.png',
+    stack: ['Python', 'OpenAI Whisper', 'Streamlit', 'Speech Recognition'],
+    work: [
+      'Built a speech-to-text application supporting MP3, WAV, and MP4 meeting recordings',
+      'Implemented file validation, safe storage, transcript generation, and Word Error Rate (WER) evaluation',
+      'Developed an interactive Streamlit interface for uploading media and viewing transcripts',
+    ],
+    result: 'High-accuracy automated transcription & WER analytics',
+    sourceUrl: 'https://github.com/satyam0211/',
+  },
+  {
+    number: '03',
     title: 'FXConvert — Real-Time Currency Converter',
     category: 'Front-End Web Application',
     description: 'A responsive web application that converts global currencies in real-time using live REST API exchange rates.',
     icon: LuCoins,
     tone: 'plum',
-    image: '/assets/projects/fxconvert-preview.png',
+    image: '/assets/projects/project-finance.png',
     stack: ['HTML5', 'CSS3', 'JavaScript (ES6+)', 'REST APIs'],
     work: [
-      'Integrated external REST APIs for fetching dynamic live exchange rates',
-      'Implemented instant currency swapping and automatic country flag mapping',
-      'Designed a clean, responsive web layout optimized for desktop and mobile',
+      'Built a responsive currency converter using live REST API exchange rates',
+      'Added currency swapping, validation, error handling, and responsive UI',
     ],
     result: 'Real-time API integration & instant conversion',
     liveUrl: 'https://satyam0211.github.io/Fx-Currency-Convertor/',
     sourceUrl: 'https://github.com/satyam0211/Fx-Currency-Convertor',
   },
   {
-    number: '02',
+    number: '04',
+    title: 'Interactive Snake Game',
+    category: 'Vanilla JS Arcade Game',
+    description: 'Classic arcade Snake game built with pure Vanilla JavaScript, featuring score tracking and persistent local storage high scores.',
+    icon: LuGamepad2,
+    tone: 'amber',
+    image: '/assets/projects/project-agency.png',
+    stack: ['HTML5', 'CSS3', 'JavaScript (ES6)', 'Local Storage'],
+    work: [
+      'Developed a browser-based Snake game with keyboard controls and collision detection',
+      'Added dynamic speed scaling and persistent high scores using LocalStorage',
+    ],
+    result: 'Smooth 60fps game loop & persistent high score',
+    liveUrl: 'https://satyam0211.github.io/snake-game/',
+    sourceUrl: 'https://github.com/satyam0211/snake-game',
+  },
+  {
+    number: '05',
     title: 'Zomato Data Analysis & Visualization',
     category: 'Data Science & Sentiment Analysis',
     description: 'Exploratory data analysis and review sentiment modeling on Zomato restaurant datasets to derive key business insights.',
     icon: FaChartBar,
-    tone: 'amber',
-    image: '/assets/projects/zomato-analysis-preview.png',
+    tone: 'plum',
+    image: '/assets/projects/project-healthcare.png',
     stack: ['Python', 'Pandas', 'NumPy', 'Matplotlib', 'Seaborn'],
     work: [
       'Cleaned & preprocessed raw restaurant dataset to handle missing and noisy records',
@@ -38,31 +88,13 @@ const projects = [
     sourceUrl: 'https://github.com/satyam0211/Zomato-Data-Analysis',
   },
   {
-    number: '03',
-    title: 'Interactive Snake Game',
-    category: 'Vanilla JS Arcade Game',
-    description: 'Classic arcade Snake game built with pure Vanilla JavaScript, featuring score tracking and persistent local storage high scores.',
-    icon: LuGamepad2,
-    tone: 'teal',
-    image: '/assets/projects/snake-game-preview.png',
-    stack: ['HTML5', 'CSS3', 'JavaScript (ES6)', 'Local Storage'],
-    work: [
-      'Implemented game physics, food generation, score counter, and collision detection',
-      'Persisted local high-scores across browser sessions using HTML5 Local Storage',
-      'Created smooth keyboard controls, dynamic speed ramping, and restart mechanics',
-    ],
-    result: 'Smooth 60fps game loop & persistent high score',
-    liveUrl: 'https://satyam0211.github.io/snake-game/',
-    sourceUrl: 'https://github.com/satyam0211/snake-game',
-  },
-  {
-    number: '04',
+    number: '06',
     title: 'Insta-Clone UI',
     category: 'Responsive Interface Clone',
     description: 'A pixel-perfect, responsive frontend recreation of Instagram featuring key social media interface components.',
     icon: LuInstagram,
     tone: 'lavender',
-    image: '/assets/projects/instaclone-preview.png',
+    image: '/assets/projects/project-realty.png',
     stack: ['HTML5', 'CSS3', 'Git', 'GitHub'],
     work: [
       'Recreated Instagram Stories bar, Feed posts, Direct Chat, and Profile grid layouts',
@@ -131,3 +163,4 @@ function Projects() {
 }
 
 export default Projects
+

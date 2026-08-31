@@ -27,7 +27,7 @@ function Contact() {
 
             <div className="mt-10 space-y-3">
               <a className="contact-detail" href="mailto:smsatyam3004@gmail.com"><span><FaRegEnvelope /></span><div><small>Email</small><strong>smsatyam3004@gmail.com</strong></div><LuArrowUpRight /></a>
-              <a className="contact-detail" href="tel:+917526027700"><span><FaPhone /></span><div><small>Phone / WhatsApp</small><strong>+91-7526027700</strong></div><LuArrowUpRight /></a>
+              <a className="contact-detail" href="tel:+917562027700"><span><FaPhone /></span><div><small>Phone / WhatsApp</small><strong>+91-7562027700</strong></div><LuArrowUpRight /></a>
               <div className="contact-detail"><span><LuMapPin /></span><div><small>Location</small><strong>Lucknow, Uttar Pradesh · Open to Relocate / Remote</strong></div></div>
               <div className="contact-detail"><span><LuBriefcaseBusiness /></span><div><small>Availability</small><strong>Ready to Join Immediately (Full-Time / Intern)</strong></div></div>
             </div>

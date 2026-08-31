@@ -3,32 +3,33 @@ import { LuArrowUpRight, LuBriefcaseBusiness, LuBuilding2, LuCalendarDays, LuChe
 const experiences = [
   {
     period: '2025 — Present',
-    role: 'Full Stack MERN & Web Developer',
+    role: 'Full Stack MERN & AI-Assisted Developer',
     company: 'Independent / Academic Projects',
-    location: 'Lucknow, India · Remote',
+    location: 'Lucknow, UP · Remote / Open to Relocate',
     type: 'Project Engineering',
     website: 'https://github.com/satyam0211/',
-    summary: 'Designing, building, and deploying responsive web applications using React.js, Node.js, Express, MongoDB, and REST APIs.',
+    summary: 'Designing, building, and deploying responsive full-stack web applications using React.js, Node.js, Express.js, MongoDB, REST APIs, JWT, and Socket.io.',
     achievements: [
-      'Engineered FXConvert, a real-time currency converter using live REST APIs and dynamic flag mapping.',
-      'Developed an Instagram UI clone with responsive Stories, Feed, and Chat component layouts.',
-      'Built a feature-rich Vanilla JS Snake game with Local Storage high-score persistence.',
+      'Engineered PizzaFlow, a full-stack real-time ordering & inventory system with Socket.io, Razorpay payments, JWT & RBAC.',
+      'Built an AI-Powered Meeting Audio & Video Transcription System with Python, OpenAI Whisper, and Streamlit.',
+      'Developed FXConvert currency converter with live REST API exchange rates and country flag mapping.',
+      'Created an interactive browser Snake Game with dynamic speed scaling and LocalStorage high scores.',
     ],
-    stack: ['React.js', 'Node.js', 'Express', 'MongoDB', 'JavaScript', 'REST APIs'],
+    stack: ['React.js', 'Node.js', 'Express.js', 'MongoDB', 'Socket.io', 'Razorpay API', 'JWT', 'Jest', 'Python', 'Streamlit'],
     current: true,
   },
   {
     period: 'June 2025 — June 2025',
     role: 'Data Science & Machine Learning Intern',
     company: 'GrasTech',
-    location: 'India · Virtual Internship',
-    type: 'Internship',
+    location: 'India · Practical Training',
+    type: 'Practical Training',
     website: 'https://github.com/satyam0211/',
-    summary: 'Gained hands-on experience in data science, exploratory data analysis (EDA), statistics, and machine learning models.',
+    summary: 'Completed 1-month practical training program covering Python fundamentals, data processing, EDA, and Machine Learning concepts.',
     achievements: [
-      'Performed data cleaning, preprocessing, and EDA on real-world datasets using Pandas and NumPy.',
+      'Performed data cleaning, preprocessing, and EDA on real-world datasets using Python, Pandas, and NumPy.',
       'Created data visualizations and statistical plots using Matplotlib and Seaborn.',
-      'Implemented fundamentals of Linear Regression, Logistic Regression, Classification, and Sentiment Analysis.',
+      'Implemented fundamentals of Linear & Logistic Regression, Classification, and Sentiment Analysis.',
     ],
     stack: ['Python', 'Pandas', 'NumPy', 'Matplotlib', 'Seaborn', 'Machine Learning', 'EDA'],
   },
@@ -47,7 +48,7 @@ function Experience() {
           </div>
           <div className="experience-intro lg:ml-auto">
             <LuBriefcaseBusiness />
-            <div><strong>6+ years</strong><span>Building and shipping digital products</span></div>
+            <div><strong>Practical &amp; Academic</strong><span>Building full-stack MERN &amp; AI web apps</span></div>
           </div>
         </div>
 
@@ -87,3 +88,4 @@ function Experience() {
 }
 
 export default Experience
+
