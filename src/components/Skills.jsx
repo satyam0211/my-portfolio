@@ -1,6 +1,6 @@
 import { FaChartBar, FaCss3Alt, FaGitAlt, FaGithub, FaHtml5, FaJs, FaNodeJs, FaPython, FaReact } from 'react-icons/fa6'
 import { SiExpress, SiJest, SiMongodb, SiMysql, SiPostman, SiSocketdotio } from 'react-icons/si'
-import { LuBrainCircuit, LuBraces, LuDatabase, LuGlobe, LuLayoutTemplate, LuRadio } from 'react-icons/lu'
+import { LuBrainCircuit, LuBraces, LuDatabase, LuLayoutTemplate, LuRadio } from 'react-icons/lu'
 
 const skillGroups = [
   {
@@ -41,16 +41,6 @@ const skillGroups = [
     icon: LuBrainCircuit,
     skills: [
       ['Jest', SiJest], ['Git', FaGitAlt], ['GitHub', FaGithub], ['Postman', SiPostman], ['VS Code & Vite', LuBraces], ['AI Vibe Coding', LuBrainCircuit], ['Prompt Engineering', LuBrainCircuit],
-    ],
-  },
-  {
-    number: '05',
-    tone: 'teal',
-    title: 'Languages',
-    description: 'Fluent in spoken and written professional communication.',
-    icon: LuGlobe,
-    skills: [
-      ['English', LuGlobe], ['Hindi', LuGlobe],
     ],
   },
 ]

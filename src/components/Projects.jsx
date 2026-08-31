@@ -9,7 +9,7 @@ const projects = [
     description: 'A full-stack pizza ordering platform with real-time order tracking using Socket.io, Razorpay payments, JWT authentication, RBAC, and automated inventory management.',
     icon: LuPizza,
     tone: 'violet',
-    image: '/assets/projects/project-commerce.png',
+    image: '/assets/projects/pizzaflow-preview.jpg',
     stack: ['React.js', 'Node.js', 'Express.js', 'MongoDB', 'Socket.io', 'Razorpay API', 'JWT', 'Jest', 'Node-Cron'],
     work: [
       'Built a full-stack pizza ordering platform with real-time order tracking using Socket.io',
@@ -26,7 +26,7 @@ const projects = [
     description: 'A speech-to-text application supporting MP3, WAV, and MP4 meeting recordings with transcript generation and Word Error Rate (WER) evaluation.',
     icon: LuAudioLines,
     tone: 'teal',
-    image: '/assets/projects/project-workspace.png',
+    image: '/assets/projects/ai-transcription-preview.jpg',
     stack: ['Python', 'OpenAI Whisper', 'Streamlit', 'Speech Recognition'],
     work: [
       'Built a speech-to-text application supporting MP3, WAV, and MP4 meeting recordings',
@@ -43,7 +43,7 @@ const projects = [
     description: 'A responsive web application that converts global currencies in real-time using live REST API exchange rates.',
     icon: LuCoins,
     tone: 'plum',
-    image: '/assets/projects/project-finance.png',
+    image: '/assets/projects/fxconvert-preview.png',
     stack: ['HTML5', 'CSS3', 'JavaScript (ES6+)', 'REST APIs'],
     work: [
       'Built a responsive currency converter using live REST API exchange rates',
@@ -60,7 +60,7 @@ const projects = [
     description: 'Classic arcade Snake game built with pure Vanilla JavaScript, featuring score tracking and persistent local storage high scores.',
     icon: LuGamepad2,
     tone: 'amber',
-    image: '/assets/projects/project-agency.png',
+    image: '/assets/projects/snake-game-preview.png',
     stack: ['HTML5', 'CSS3', 'JavaScript (ES6)', 'Local Storage'],
     work: [
       'Developed a browser-based Snake game with keyboard controls and collision detection',
@@ -77,7 +77,7 @@ const projects = [
     description: 'Exploratory data analysis and review sentiment modeling on Zomato restaurant datasets to derive key business insights.',
     icon: FaChartBar,
     tone: 'plum',
-    image: '/assets/projects/project-healthcare.png',
+    image: '/assets/projects/zomato-analysis-preview.png',
     stack: ['Python', 'Pandas', 'NumPy', 'Matplotlib', 'Seaborn'],
     work: [
       'Cleaned & preprocessed raw restaurant dataset to handle missing and noisy records',
@@ -94,7 +94,7 @@ const projects = [
     description: 'A pixel-perfect, responsive frontend recreation of Instagram featuring key social media interface components.',
     icon: LuInstagram,
     tone: 'lavender',
-    image: '/assets/projects/project-realty.png',
+    image: '/assets/projects/instaclone-preview.png',
     stack: ['HTML5', 'CSS3', 'Git', 'GitHub'],
     work: [
       'Recreated Instagram Stories bar, Feed posts, Direct Chat, and Profile grid layouts',
